@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "spreo",
+  "version": "1.0.0",
+  "description": "Find, read, create and edit Spreo collaborative whiteboards from your AI tools.",
+  "author": {
+    "name": "Spreo",
+    "url": "https://spreo.io"
+  },
+  "homepage": "https://spreo.io/product/mcp",
+  "keywords": ["whiteboard", "retrospective", "agile", "sprint planning", "collaboration"]
+}

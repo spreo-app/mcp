@@ -1,0 +1,10 @@
+{
+  "name": "spreo",
+  "version": "1.0.0",
+  "description": "Find, read, create and edit Spreo collaborative whiteboards from Gemini CLI.",
+  "mcpServers": {
+    "spreo": {
+      "httpUrl": "https://mcp.spreo.io/mcp"
+    }
+  }
+}

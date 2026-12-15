@@ -45,6 +45,10 @@ codex mcp login spreo
 
 Sign in to Spreo when prompted and choose **Authorize**. The Codex CLI, IDE extension and ChatGPT desktop app share this setup, so you only do it once.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/...)
+
 ### Other MCP clients
 
 Add `https://mcp.spreo.io/mcp` as a remote MCP server using the Streamable HTTP transport, and sign in when prompted.

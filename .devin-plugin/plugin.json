@@ -1,0 +1,18 @@
+{
+  "name": "spreo",
+  "displayName": "Spreo",
+  "description": "Build retros, workshops and roadmaps on Spreo boards from a prompt, edit existing boards and summarise what your team wrote",
+  "shortDescription": "Whiteboards for software teams",
+  "homepage": "https://spreo.io/product/mcp",
+  "repository": "https://github.com/spreo-app/mcp",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "Productivity",
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "spreo": {
+      "url": "https://mcp.spreo.io/mcp"
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Connect AI tools to [Spreo](https://spreo.io), the collaborative whiteboard and meeting platform for agile teams. Once connected, your AI tool can find your workspaces and boards, read what's on them, and create or edit boards for you.
 
-This is a hosted server, so there's nothing to install or run.
+This is a hosted server, so there's nothing to install or run. In Claude and ChatGPT, you add Spreo from the app's own directory. Other clients connect to the server URL:
 
 ```
 https://mcp.spreo.io/mcp
@@ -10,13 +10,23 @@ https://mcp.spreo.io/mcp
 
 ## Setup
 
-You need a Spreo account. The server uses OAuth, so you sign in with Spreo and choose which account to connect. You don't need an API key.
+The server uses OAuth, so you sign in with Spreo and choose which account to connect. If you don't have a Spreo account yet, you can create one when you sign in. You don't need an API key.
 
 ### Claude
 
-1. Open **Settings > Connectors** and choose to add a custom connector.
-2. Enter `https://mcp.spreo.io/mcp` as the URL.
-3. Connect, sign in to Spreo, and approve access.
+1. Open the [Spreo listing in Claude's directory](https://claude.ai/directory/spreo), or go to Plugins in Claude and search for Spreo.
+2. Choose **Add**.
+3. When asked, sign in to Spreo and choose **Authorize**.
+
+To use it, select **+** in a chat, then **Connectors**, and check Spreo is on. On Claude Team and Enterprise, an Owner may need to enable Spreo for your organisation first.
+
+### ChatGPT
+
+1. Open the [Spreo plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b0efc175b8c8191bc0a72abf65a1da0), or go to Plugins in ChatGPT and search for Spreo.
+2. Choose **Install plugin**.
+3. When asked, choose **Connect**, sign in to Spreo and choose **Authorize**.
+
+To use it, type `@` in a chat and choose Spreo. On ChatGPT Business, Enterprise and Edu, your workspace admin may need to make Spreo available first.
 
 ### Claude Code
 
@@ -25,6 +35,15 @@ claude mcp add --transport http spreo https://mcp.spreo.io/mcp
 ```
 
 Then run `/mcp` inside Claude Code to sign in.
+
+### Codex
+
+```bash
+codex mcp add spreo --url https://mcp.spreo.io/mcp
+codex mcp login spreo
+```
+
+Sign in to Spreo when prompted and choose **Authorize**. The Codex CLI, IDE extension and ChatGPT desktop app share this setup, so you only do it once.
 
 ### Other MCP clients
 

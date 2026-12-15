@@ -15,7 +15,7 @@ Add the remote server, then sign in with a Spreo account when prompted (OAuth, n
 https://mcp.spreo.io/mcp
 ```
 
-- Claude: Settings > Connectors > add a custom connector with the URL above.
+- Claude: add Spreo from [Claude's directory](https://claude.ai/directory/spreo), or go to Plugins and search for Spreo.
 - Claude Code: `claude mcp add --transport http spreo https://mcp.spreo.io/mcp`, then run `/mcp` to sign in.
 - Other clients: add the URL as a remote MCP server using Streamable HTTP.
 

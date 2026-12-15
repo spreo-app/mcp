@@ -47,7 +47,9 @@ Sign in to Spreo when prompted and choose **Authorize**. The Codex CLI, IDE exte
 
 ### Kiro
 
-[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/...)
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=spreo&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.spreo.io%2Fmcp%22%7D)
+
+Select **Add to Kiro**, then sign in to Spreo when prompted and choose **Authorize**.
 
 ### Other MCP clients
 

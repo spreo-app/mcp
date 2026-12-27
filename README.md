@@ -1,5 +1,7 @@
 # Spreo MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-spreo-app-mcp-a465f017/badge.svg)](https://www.tensorblock.co/mcp/servers/github-spreo-app-mcp-a465f017)
+
 Connect AI tools to [Spreo](https://spreo.io), the collaborative whiteboard and meeting platform for agile teams. Once connected, your AI tool can find your workspaces and boards, read what's on them, and create or edit boards for you.
 
 This is a hosted server, so there's nothing to install or run. In Claude and ChatGPT, you add Spreo from the app's own directory. Other clients connect to the server URL:
